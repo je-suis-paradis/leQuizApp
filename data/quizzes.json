@@ -1,0 +1,70 @@
+[
+    {
+        "id": 1,
+        "title": "Natural Science",
+        "description": "Put your knowledge of the natural world to the test.",
+        "questions": [
+            {
+                "question": "How would you write water with only three characters?",
+                "options": ["H2O", "wTR", "NaCl", "oH2"],
+                "correct": 0
+            },
+            {
+                "question": "What planet do we sometimes refer to as the Red Planet?",
+                "options": ["Venus", "Saturn", "Rosetta-b16.alpha", "Mars"],
+                "correct": 3
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "title": "Social Science",
+        "description": "History, geography, and how humans work.",
+        "questions": [
+            {
+                "question": "What is the capital of Sweden?",
+                "options": ["Oslo", "Copenhagen", "Stockholm", "Helsinki"],
+                "correct": 2
+            },
+            {
+                "question": "In what year did World War II end?",
+                "options": ["1943", "1945", "1947", "1950"],
+                "correct": 1
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "title": "Pop Culture",
+        "description": "Movies, music, and all things entertainment.",
+        "questions": [
+            {
+                "question": "Who played Jack in Titanic?",
+                "options": ["Brad Pitt", "Leonardo DiCaprio", "Tom Cruise", "Johnny Depp"],
+                "correct": 1
+            },
+            {
+                "question": "What band sang Bohemian Rhapsody?",
+                "options": ["The Beatles", "Led Zeppelin", "Queen", "Pink Floyd"],
+                "correct": 2
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "title": "Sports",
+        "description": "Goals, touchdowns, and athletic glory.",
+        "questions": [
+            {
+                "question": "How many players are on a soccer team on the field?",
+                "options": ["9", "10", "11", "12"],
+                "correct": 2
+            },
+            {
+                "question": "Which country has won the most FIFA World Cups?",
+                "options": ["Germany", "Argentina", "Brazil", "Italy"],
+                "correct": 2
+            }
+        ]
+    }
+]

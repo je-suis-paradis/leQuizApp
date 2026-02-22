@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Capriola&family=Fraunces:opsz,wght,SOFT@9..144,400,50&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="./css/style.css" />
+
+		<title>le Quiz App</title>
+	</head>
+	<body>
+		<section id="landing-view">
+			<h1 class="big-head">welcome to a smoother quiz experience</h1>
+			<p class="upper-body">
+				this is your time to shine. take on your friends in a fierce general
+				knowledge battle. or use the create-a-quiz thingy and DIY a specialized
+				quiz.
+			</p>
+
+			<h2 class="little-head">pick your quiz:</h2>
+			<ul id="quiz-list">
+				<li>QUIZ 1</li>
+				<li>QUIZ 2</li>
+				<li>QUIZ 3</li>
+				<li>QUIZ 4</li>
+			</ul>
+
+			<button id="create-quiz-btn">+ Create-A-Quiz</button>
+		</section>
+
+		<section id="quiz-view" hidden>
+			<h2 id="quiz-title" class="little-head">Quiz Title</h2>
+
+			<div class="quiz-card">
+				<p id="question-counter">Question: 1 / 10</p>
+				<h3 id="question-text">Here B Question</h3>
+
+				<div id="options-container">
+					<ul>
+						<li>option-a</li>
+						<li>option-b</li>
+						<li>option-c</li>
+						<li>option-d</li>
+					</ul>
+				</div>
+
+				<div class="navigation-area">
+					<button id="next-btn">NEXT ▶︎</button>
+				</div>
+			</div>
+		</section>
+
+		<section id="result-view" hidden>
+			<div class="result-card">
+				<h2 id="result-heading" class="little-head">
+					the result is in! you scored:
+				</h2>
+				<p id="player-score">0 / 0</p>
+				<p id="player-boost">...</p>
+
+				<div class="result-buttons">
+					<button id="play-again">↻ Play Again</button>
+					<button id="back-home">▶︎ Take Another Quiz</button>
+				</div>
+			</div>
+		</section>
+
+		<section id="create-view" hidden>
+			<h2 id="create-a-quiz" class="little-head">
+				go on, create-a-quiz and show 'em what you got!
+			</h2>
+			<p id="construction-instructions">
+				Now, this is all you! Set a title and add a description (which is
+				optional; however, if you intend to let other users play, it is a nice
+				feature or gesture.)
+			</p>
+			<div id="quiz-maker">
+				<form class="general-info">
+					<input
+						type="text"
+						id="quiz-title-input"
+						placeholder="Enter quiz title..."
+						required
+						minlength="10"
+						maxlength="60"
+					/>
+					<input
+						type="text"
+						id="quiz-description-input"
+						placeholder="Short description (optional)"
+						minlength="60"
+						maxlength="450"
+					/>
+				</form>
+			</div>
+
+			<div class="create-card">
+				<div id="questions-container">
+					<div class="quiz-question">
+						<h3>Question 1</h3>
+						<input
+							type="text"
+							class="question-input"
+							placeholder="Write your question"
+						/>
+
+						<label class="answer-option">
+							<input type="radio" name="correct-q1" value="0" />
+							<input type="text" class="answer-input" placeholder="Answer A" />
+						</label>
+
+						<label class="answer-option">
+							<input type="radio" name="correct-q1" value="0" />
+							<input type="text" class="answer-input" placeholder="Answer B" />
+						</label>
+
+						<label class="answer-option">
+							<input type="radio" name="correct-q1" value="0" />
+							<input type="text" class="answer-input" placeholder="Answer C" />
+						</label>
+
+						<label class="answer-option">
+							<input type="radio" name="correct-q1" value="0" />
+							<input type="text" class="answer-input" placeholder="Answer D" />
+						</label>
+					</div>
+				</div>
+
+				<button type="button" id="add-question-btn">
+					+ Add Another Question
+				</button>
+
+				<p class="warning-text">»double-check for typos before you save!«</p>
+
+				<button type="button" id="save-quiz-btn">Save Quiz</button>
+			</div>
+		</section>
+
+		<!-- JavaScript -->
+		<script src="./js/app.js"></script>
+	</body>
+</html>
